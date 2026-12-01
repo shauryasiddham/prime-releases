@@ -1,24 +1,24 @@
 {
-  "version": "0.9.5",
-  "released": "2026-12-01T13:13:02.148Z",
-  "notes": "YouTube no longer blocks videos when the ad blocker is on, and ad-blocking lists now update every day.",
-  "size": 123683079,
-  "sha256": "1632db401020341fe6f8643df2965b9b1cc20c4f7a09134d8446110675cb84d7",
+  "version": "0.9.6",
+  "released": "2026-12-01T13:16:23.854Z",
+  "notes": "Picture-in-picture button in the address bar while a video plays, and Prime starts faster.",
+  "size": 123683482,
+  "sha256": "09c312357f472b657611014a5518eb696b5e24983401fada81e6734b0744405e",
   "parts": [
     {
-      "path": "versions/0.9.5/Prime-for-Mac.zip.part00",
+      "path": "versions/0.9.6/Prime-for-Mac.zip.part00",
       "size": 52428800,
-      "sha256": "99f9404c3105693e50b366955302f815a29fe1fcbeae836160b342c80a5188e0"
+      "sha256": "a2c8eb1af4420b6943a7904e84a9b160ef5232944505771902f5cef1422eab6f"
     },
     {
-      "path": "versions/0.9.5/Prime-for-Mac.zip.part01",
+      "path": "versions/0.9.6/Prime-for-Mac.zip.part01",
       "size": 52428800,
-      "sha256": "91eca5295332b843888a5084dad225c8aa473762dd64c48ee6764f2c6078e392"
+      "sha256": "cd8c2391cd476271a022b7f57e3d6ac26a1c977a5c843b67662660a423ad3503"
     },
     {
-      "path": "versions/0.9.5/Prime-for-Mac.zip.part02",
-      "size": 18825479,
-      "sha256": "a3e4b61f362a2df949f19330637f5c6b7f78348199aea91376e63cd4aab7be7e"
+      "path": "versions/0.9.6/Prime-for-Mac.zip.part02",
+      "size": 18825882,
+      "sha256": "1817f3e6ecdb526fce8ebd4c9333d7e7f006f8d06484706091f7d5721fec7439"
     }
   ]
 }
