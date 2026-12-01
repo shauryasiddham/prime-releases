@@ -1,24 +1,24 @@
 {
-  "version": "0.9.6",
-  "released": "2026-12-01T13:16:23.854Z",
-  "notes": "Picture-in-picture button in the address bar while a video plays, and Prime starts faster.",
-  "size": 123683482,
-  "sha256": "09c312357f472b657611014a5518eb696b5e24983401fada81e6734b0744405e",
+  "version": "0.9.7",
+  "released": "2026-12-01T13:24:43.712Z",
+  "notes": "AI on this Mac is back (Settings): see every model on your Mac and delete the ones you don't use.",
+  "size": 123691373,
+  "sha256": "84addb13de9e8bd8afcd136a00a839b730fa57fbfc09aa65f3716acc02e02ba2",
   "parts": [
     {
-      "path": "versions/0.9.6/Prime-for-Mac.zip.part00",
+      "path": "versions/0.9.7/Prime-for-Mac.zip.part00",
       "size": 52428800,
-      "sha256": "a2c8eb1af4420b6943a7904e84a9b160ef5232944505771902f5cef1422eab6f"
+      "sha256": "29fab1a24b1d887399aac393efc533843ba5c26bee2679893a7b885d4e71ec04"
     },
     {
-      "path": "versions/0.9.6/Prime-for-Mac.zip.part01",
+      "path": "versions/0.9.7/Prime-for-Mac.zip.part01",
       "size": 52428800,
-      "sha256": "cd8c2391cd476271a022b7f57e3d6ac26a1c977a5c843b67662660a423ad3503"
+      "sha256": "ca15423e7aeee56db00986d288d8029d790347b958610c9c6409a4fbb24539ed"
     },
     {
-      "path": "versions/0.9.6/Prime-for-Mac.zip.part02",
-      "size": 18825882,
-      "sha256": "1817f3e6ecdb526fce8ebd4c9333d7e7f006f8d06484706091f7d5721fec7439"
+      "path": "versions/0.9.7/Prime-for-Mac.zip.part02",
+      "size": 18833773,
+      "sha256": "d13ced36ed20083cac96ce55427687996d5ec6880f78f510ec8d97810985cbe8"
     }
   ]
 }
