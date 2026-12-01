@@ -1,24 +1,24 @@
 {
-  "version": "0.9.4",
-  "released": "2026-11-28T08:28:04.731Z",
-  "notes": "The bookmark star is always in the address bar now (and in the sidebar in Minimal style).",
-  "size": 123682218,
-  "sha256": "5474b3627658ab7556aa632943ca66640de4957a0d59ac1b223c48a0986cb71b",
+  "version": "0.9.5",
+  "released": "2026-12-01T13:13:02.148Z",
+  "notes": "YouTube no longer blocks videos when the ad blocker is on, and ad-blocking lists now update every day.",
+  "size": 123683079,
+  "sha256": "1632db401020341fe6f8643df2965b9b1cc20c4f7a09134d8446110675cb84d7",
   "parts": [
     {
-      "path": "versions/0.9.4/Prime-for-Mac.zip.part00",
+      "path": "versions/0.9.5/Prime-for-Mac.zip.part00",
       "size": 52428800,
-      "sha256": "c9bd1721413a1769984ac3ac3957cd96c8167a827262c691c0c591512717c0ff"
+      "sha256": "99f9404c3105693e50b366955302f815a29fe1fcbeae836160b342c80a5188e0"
     },
     {
-      "path": "versions/0.9.4/Prime-for-Mac.zip.part01",
+      "path": "versions/0.9.5/Prime-for-Mac.zip.part01",
       "size": 52428800,
-      "sha256": "8d395fdf59af3074275b25144a9f84a2a727f98c3a2b6471fc0aa6c04761b493"
+      "sha256": "91eca5295332b843888a5084dad225c8aa473762dd64c48ee6764f2c6078e392"
     },
     {
-      "path": "versions/0.9.4/Prime-for-Mac.zip.part02",
-      "size": 18824618,
-      "sha256": "ac3fa30bd806f4fa5dc219861c074add9c2a3fe5656b8fc5457f140bdcc5fe42"
+      "path": "versions/0.9.5/Prime-for-Mac.zip.part02",
+      "size": 18825479,
+      "sha256": "a3e4b61f362a2df949f19330637f5c6b7f78348199aea91376e63cd4aab7be7e"
     }
   ]
 }
