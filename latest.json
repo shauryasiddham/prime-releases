@@ -1,24 +1,24 @@
 {
-  "version": "0.9.9",
-  "released": "2026-12-03T03:41:01.434Z",
-  "notes": "Fixes YouTube videos failing with “Something went wrong”.",
-  "size": 123692063,
-  "sha256": "9e4064a781c75d5453868fc507376dd58f04f682723739e9ee06ae8a96a30c9e",
+  "version": "1.0.0",
+  "released": "2026-12-03T15:17:21.656Z",
+  "notes": "Desktop-app sign-ins open the app reliably, Prime can't get stuck full screen anymore, pop-ups have their own buttons, and you can rename bookmarks (right-click).",
+  "size": 123694225,
+  "sha256": "99985407065b603b0734ec0c031a911bf151cfbd2b2b30f166bf58bf2b86da0e",
   "parts": [
     {
-      "path": "versions/0.9.9/Prime-for-Mac.zip.part00",
+      "path": "versions/1.0.0/Prime-for-Mac.zip.part00",
       "size": 52428800,
-      "sha256": "fb35de99945d55c41d75eec49939365eba51c4f4220c6a4079c57858e1514e19"
+      "sha256": "726f131c20c5a7d167a8b9c93b234523a7fdf48bbabc07f9afb57d1e3e819bd0"
     },
     {
-      "path": "versions/0.9.9/Prime-for-Mac.zip.part01",
+      "path": "versions/1.0.0/Prime-for-Mac.zip.part01",
       "size": 52428800,
-      "sha256": "72265fcf0e72c9b473d38503ab5dda400c1df5f6880337669402963968e65ca5"
+      "sha256": "d6e083224a34ec404c89a44d4a71ec04fb27a212ab820211b4141f07c38710c1"
     },
     {
-      "path": "versions/0.9.9/Prime-for-Mac.zip.part02",
-      "size": 18834463,
-      "sha256": "b89ab1702a36bd6fb43c5e3d5c6cae6142b20a202b233e6468897d26446dc891"
+      "path": "versions/1.0.0/Prime-for-Mac.zip.part02",
+      "size": 18836625,
+      "sha256": "ed8493c2ab87f6c831c836f3e947cdfdeb3296702161970fa273ffe52ae97423"
     }
   ]
 }
