@@ -1,24 +1,24 @@
 {
-  "version": "0.9.8",
-  "released": "2026-12-02T08:41:04.052Z",
-  "notes": "YouTube should stop warning about the ad blocker; ads stay blocked.",
-  "size": 123691935,
-  "sha256": "3be663877adbef96376488c7b570a6573a456d63b6e201103c24fd25881b7d9e",
+  "version": "0.9.9",
+  "released": "2026-12-03T03:41:01.434Z",
+  "notes": "Fixes YouTube videos failing with “Something went wrong”.",
+  "size": 123692063,
+  "sha256": "9e4064a781c75d5453868fc507376dd58f04f682723739e9ee06ae8a96a30c9e",
   "parts": [
     {
-      "path": "versions/0.9.8/Prime-for-Mac.zip.part00",
+      "path": "versions/0.9.9/Prime-for-Mac.zip.part00",
       "size": 52428800,
-      "sha256": "c15c5f51d2d9354b07c9e1995356c163114354c1c63910a06dbbf0dd911c06ab"
+      "sha256": "fb35de99945d55c41d75eec49939365eba51c4f4220c6a4079c57858e1514e19"
     },
     {
-      "path": "versions/0.9.8/Prime-for-Mac.zip.part01",
+      "path": "versions/0.9.9/Prime-for-Mac.zip.part01",
       "size": 52428800,
-      "sha256": "12423a38deab1900898fcca333a3d97422af9c7fa410588550a17ff8ed22f0fd"
+      "sha256": "72265fcf0e72c9b473d38503ab5dda400c1df5f6880337669402963968e65ca5"
     },
     {
-      "path": "versions/0.9.8/Prime-for-Mac.zip.part02",
-      "size": 18834335,
-      "sha256": "958a190555a53d23d173dfc0f1a13de13faa11ba02b272d498a37fb71b0d8504"
+      "path": "versions/0.9.9/Prime-for-Mac.zip.part02",
+      "size": 18834463,
+      "sha256": "b89ab1702a36bd6fb43c5e3d5c6cae6142b20a202b233e6468897d26446dc891"
     }
   ]
 }
