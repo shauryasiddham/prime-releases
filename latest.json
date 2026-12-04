@@ -1,24 +1,24 @@
 {
-  "version": "1.1.0",
-  "released": "2026-12-04T13:38:48.536Z",
-  "notes": "Focus: lock videos to 1× (Settings → Video), a daily YouTube limit, and new YouTube focus options in Tweaks.",
-  "size": 123698588,
-  "sha256": "abc30ffb8e7c9ab992b4110648392d675ac740c8a8a8da1f6e84418f40a07c40",
+  "version": "1.1.1",
+  "released": "2026-12-04T17:04:33.786Z",
+  "notes": "The daily YouTube time limit is gone.",
+  "size": 123696991,
+  "sha256": "fc7839e79ade59b7032045d9abd00645ab592b7f73fe71a9f634c2a86c6667bc",
   "parts": [
     {
-      "path": "versions/1.1.0/Prime-for-Mac.zip.part00",
+      "path": "versions/1.1.1/Prime-for-Mac.zip.part00",
       "size": 52428800,
-      "sha256": "862f4a99c18032d5ad7a9f32329d39303de6ba7d8748b5e20cfad4ac97e557d8"
+      "sha256": "7e275af5c66e9512efa71311fd6aa626c59d1cf71ee532ca33c26837fce9c950"
     },
     {
-      "path": "versions/1.1.0/Prime-for-Mac.zip.part01",
+      "path": "versions/1.1.1/Prime-for-Mac.zip.part01",
       "size": 52428800,
-      "sha256": "0576043fc5c1ace651f6c27eac3b58e15e970655bfd7f520c7fb6b1e1a594887"
+      "sha256": "ad826edb75b384492b9f9e3ea51bf1cf9486d3f00fc7f6995d36248a8057fac3"
     },
     {
-      "path": "versions/1.1.0/Prime-for-Mac.zip.part02",
-      "size": 18840988,
-      "sha256": "220f33815ad827d8336b2fd20149803169e8d976178d4853d019637781e25e16"
+      "path": "versions/1.1.1/Prime-for-Mac.zip.part02",
+      "size": 18839391,
+      "sha256": "2856b79111582dff4f3b036ed5f0aef4bb4cc24016eb2aedcf0b5938a023946a"
     }
   ]
 }
