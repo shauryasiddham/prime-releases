@@ -1,24 +1,24 @@
 {
-  "version": "1.0.0",
-  "released": "2026-12-03T15:17:21.656Z",
-  "notes": "Desktop-app sign-ins open the app reliably, Prime can't get stuck full screen anymore, pop-ups have their own buttons, and you can rename bookmarks (right-click).",
-  "size": 123694225,
-  "sha256": "99985407065b603b0734ec0c031a911bf151cfbd2b2b30f166bf58bf2b86da0e",
+  "version": "1.1.0",
+  "released": "2026-12-04T13:38:48.536Z",
+  "notes": "Focus: lock videos to 1× (Settings → Video), a daily YouTube limit, and new YouTube focus options in Tweaks.",
+  "size": 123698588,
+  "sha256": "abc30ffb8e7c9ab992b4110648392d675ac740c8a8a8da1f6e84418f40a07c40",
   "parts": [
     {
-      "path": "versions/1.0.0/Prime-for-Mac.zip.part00",
+      "path": "versions/1.1.0/Prime-for-Mac.zip.part00",
       "size": 52428800,
-      "sha256": "726f131c20c5a7d167a8b9c93b234523a7fdf48bbabc07f9afb57d1e3e819bd0"
+      "sha256": "862f4a99c18032d5ad7a9f32329d39303de6ba7d8748b5e20cfad4ac97e557d8"
     },
     {
-      "path": "versions/1.0.0/Prime-for-Mac.zip.part01",
+      "path": "versions/1.1.0/Prime-for-Mac.zip.part01",
       "size": 52428800,
-      "sha256": "d6e083224a34ec404c89a44d4a71ec04fb27a212ab820211b4141f07c38710c1"
+      "sha256": "0576043fc5c1ace651f6c27eac3b58e15e970655bfd7f520c7fb6b1e1a594887"
     },
     {
-      "path": "versions/1.0.0/Prime-for-Mac.zip.part02",
-      "size": 18836625,
-      "sha256": "ed8493c2ab87f6c831c836f3e947cdfdeb3296702161970fa273ffe52ae97423"
+      "path": "versions/1.1.0/Prime-for-Mac.zip.part02",
+      "size": 18840988,
+      "sha256": "220f33815ad827d8336b2fd20149803169e8d976178d4853d019637781e25e16"
     }
   ]
 }
