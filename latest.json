@@ -1,24 +1,24 @@
 {
-  "version": "1.2.0",
-  "released": "2026-12-09T03:25:02.984Z",
-  "notes": "Choose Claude or Gemini: Settings → Assistant. Gemini opens beside any page with your Google account (⌘E).",
-  "size": 123699337,
-  "sha256": "577b116f3c3cc845fa38e5bb5ce45a9382aac4e4c2947700ca3c1475bec58b7c",
+  "version": "1.2.1",
+  "released": "2026-12-09T03:33:13.848Z",
+  "notes": "Claude can now control pages: clicking, typing and reading in your tabs.",
+  "size": 123700969,
+  "sha256": "6488c540b3080a08ef90a92eb828220bc6e21cf1871d8da83d5a58596830baef",
   "parts": [
     {
-      "path": "versions/1.2.0/Prime-for-Mac.zip.part00",
+      "path": "versions/1.2.1/Prime-for-Mac.zip.part00",
       "size": 52428800,
-      "sha256": "75442c5404a1aaa02a090805bb1716c152c56cadcce64494f346cdf5d292b697"
+      "sha256": "1aca5263a10f1fbc184fa276c6ba2c454fb2d71870b3127a97dbae21cd900ced"
     },
     {
-      "path": "versions/1.2.0/Prime-for-Mac.zip.part01",
+      "path": "versions/1.2.1/Prime-for-Mac.zip.part01",
       "size": 52428800,
-      "sha256": "4999ba195a2367a3128868ecb5c0057b361fd32cc970f690d33a989b72e90af6"
+      "sha256": "2fbc7d3924dd4a498c304de6a04f803982577ee3e554d307a51c1fdf18de5c76"
     },
     {
-      "path": "versions/1.2.0/Prime-for-Mac.zip.part02",
-      "size": 18841737,
-      "sha256": "efaed3154d9a4a524c4bbb29a657c6ed730178086afc40428da2d0fedd599852"
+      "path": "versions/1.2.1/Prime-for-Mac.zip.part02",
+      "size": 18843369,
+      "sha256": "5bc8480566f4b8a3c168303c8361e33cee74b4851af076e4d928c20c8702caac"
     }
   ]
 }
