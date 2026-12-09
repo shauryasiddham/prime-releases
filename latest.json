@@ -1,24 +1,24 @@
 {
-  "version": "1.1.1",
-  "released": "2026-12-04T17:04:33.786Z",
-  "notes": "The daily YouTube time limit is gone.",
-  "size": 123696991,
-  "sha256": "fc7839e79ade59b7032045d9abd00645ab592b7f73fe71a9f634c2a86c6667bc",
+  "version": "1.2.0",
+  "released": "2026-12-09T03:25:02.984Z",
+  "notes": "Choose Claude or Gemini: Settings → Assistant. Gemini opens beside any page with your Google account (⌘E).",
+  "size": 123699337,
+  "sha256": "577b116f3c3cc845fa38e5bb5ce45a9382aac4e4c2947700ca3c1475bec58b7c",
   "parts": [
     {
-      "path": "versions/1.1.1/Prime-for-Mac.zip.part00",
+      "path": "versions/1.2.0/Prime-for-Mac.zip.part00",
       "size": 52428800,
-      "sha256": "7e275af5c66e9512efa71311fd6aa626c59d1cf71ee532ca33c26837fce9c950"
+      "sha256": "75442c5404a1aaa02a090805bb1716c152c56cadcce64494f346cdf5d292b697"
     },
     {
-      "path": "versions/1.1.1/Prime-for-Mac.zip.part01",
+      "path": "versions/1.2.0/Prime-for-Mac.zip.part01",
       "size": 52428800,
-      "sha256": "ad826edb75b384492b9f9e3ea51bf1cf9486d3f00fc7f6995d36248a8057fac3"
+      "sha256": "4999ba195a2367a3128868ecb5c0057b361fd32cc970f690d33a989b72e90af6"
     },
     {
-      "path": "versions/1.1.1/Prime-for-Mac.zip.part02",
-      "size": 18839391,
-      "sha256": "2856b79111582dff4f3b036ed5f0aef4bb4cc24016eb2aedcf0b5938a023946a"
+      "path": "versions/1.2.0/Prime-for-Mac.zip.part02",
+      "size": 18841737,
+      "sha256": "efaed3154d9a4a524c4bbb29a657c6ed730178086afc40428da2d0fedd599852"
     }
   ]
 }
