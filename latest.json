@@ -1,24 +1,24 @@
 {
-  "version": "1.2.1",
-  "released": "2026-12-09T03:33:13.848Z",
-  "notes": "Claude can now control pages: clicking, typing and reading in your tabs.",
-  "size": 123700969,
-  "sha256": "6488c540b3080a08ef90a92eb828220bc6e21cf1871d8da83d5a58596830baef",
+  "version": "1.2.2",
+  "released": "2026-12-11T07:26:07.041Z",
+  "notes": "Renaming a bookmark no longer closes by itself, plus small speed-ups.",
+  "size": 123701562,
+  "sha256": "adcc8b8e80ce912e6d1a2cdea44c6a7a1dfc3cc359c5bf83965e06c9333e18c8",
   "parts": [
     {
-      "path": "versions/1.2.1/Prime-for-Mac.zip.part00",
+      "path": "versions/1.2.2/Prime-for-Mac.zip.part00",
       "size": 52428800,
-      "sha256": "1aca5263a10f1fbc184fa276c6ba2c454fb2d71870b3127a97dbae21cd900ced"
+      "sha256": "be585e80de159146518c45c5980e70ac98007757b4ec76dd2d3bade4b9767afa"
     },
     {
-      "path": "versions/1.2.1/Prime-for-Mac.zip.part01",
+      "path": "versions/1.2.2/Prime-for-Mac.zip.part01",
       "size": 52428800,
-      "sha256": "2fbc7d3924dd4a498c304de6a04f803982577ee3e554d307a51c1fdf18de5c76"
+      "sha256": "6afe769d20ca345d6c6c4e7d44523a1e276eb5b4bc4d2e2d805269ab3525fa90"
     },
     {
-      "path": "versions/1.2.1/Prime-for-Mac.zip.part02",
-      "size": 18843369,
-      "sha256": "5bc8480566f4b8a3c168303c8361e33cee74b4851af076e4d928c20c8702caac"
+      "path": "versions/1.2.2/Prime-for-Mac.zip.part02",
+      "size": 18843962,
+      "sha256": "b2daabdbc3b967a25540a303c87f37636ee0a74de31d3f6d36ea74d63f9c38a9"
     }
   ]
 }
