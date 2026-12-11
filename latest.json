@@ -1,24 +1,24 @@
 {
-  "version": "1.2.2",
-  "released": "2026-12-11T07:26:07.041Z",
-  "notes": "Renaming a bookmark no longer closes by itself, plus small speed-ups.",
-  "size": 123701562,
-  "sha256": "adcc8b8e80ce912e6d1a2cdea44c6a7a1dfc3cc359c5bf83965e06c9333e18c8",
+  "version": "1.3.0",
+  "released": "2026-12-11T07:33:28.902Z",
+  "notes": "Bookmarks per space, a font and background per space, more fonts and background styles.",
+  "size": 123703656,
+  "sha256": "4392d6fbf1fc15ee914d0b927c21f44b7bde95ddafd04e5d17f85f5a8ded40bf",
   "parts": [
     {
-      "path": "versions/1.2.2/Prime-for-Mac.zip.part00",
+      "path": "versions/1.3.0/Prime-for-Mac.zip.part00",
       "size": 52428800,
-      "sha256": "be585e80de159146518c45c5980e70ac98007757b4ec76dd2d3bade4b9767afa"
+      "sha256": "f666f50db2d4668d4a704de82779a28b2940fe893c579871dac2ff235998be79"
     },
     {
-      "path": "versions/1.2.2/Prime-for-Mac.zip.part01",
+      "path": "versions/1.3.0/Prime-for-Mac.zip.part01",
       "size": 52428800,
-      "sha256": "6afe769d20ca345d6c6c4e7d44523a1e276eb5b4bc4d2e2d805269ab3525fa90"
+      "sha256": "dd88dfe1d2594b26a4129797722e230c862ccb2ab35a00a48fd8487f68b76805"
     },
     {
-      "path": "versions/1.2.2/Prime-for-Mac.zip.part02",
-      "size": 18843962,
-      "sha256": "b2daabdbc3b967a25540a303c87f37636ee0a74de31d3f6d36ea74d63f9c38a9"
+      "path": "versions/1.3.0/Prime-for-Mac.zip.part02",
+      "size": 18846056,
+      "sha256": "ba50fe7b6a55b8d3d5a9a31b3001e7aa9012a68b991cc5aa0f82e0bbea1d5b5b"
     }
   ]
 }
