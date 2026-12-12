@@ -1,24 +1,24 @@
 {
-  "version": "1.3.1",
-  "released": "2026-12-11T07:49:15.612Z",
-  "notes": "Claude stays signed in when you quit and reopen Prime.",
-  "size": 123704812,
-  "sha256": "c27e6cfff93ffa2222b5ca1ed74e0c23939cfd0a4ff29b05b3a965ef5b2d2277",
+  "version": "1.4.0",
+  "released": "2026-12-12T13:05:58.270Z",
+  "notes": "Web panels: sites like WhatsApp or Spotify in a bar at the left edge. Uses up to a third less memory with several tabs from the same site.",
+  "size": 123710049,
+  "sha256": "0905b5bcce3d06ae266504f963bccf200c02d7a815272d0eed7edeeb83fa4ea6",
   "parts": [
     {
-      "path": "versions/1.3.1/Prime-for-Mac.zip.part00",
+      "path": "versions/1.4.0/Prime-for-Mac.zip.part00",
       "size": 52428800,
-      "sha256": "a0ddd7577f96e2dce1e393f099aa12078efa18a620faf6e4ea0820350ecb0a77"
+      "sha256": "1cbe7c804f392a5ec5179d93c62969602bca7dc05c9352f63dc2e3c70bd568b9"
     },
     {
-      "path": "versions/1.3.1/Prime-for-Mac.zip.part01",
+      "path": "versions/1.4.0/Prime-for-Mac.zip.part01",
       "size": 52428800,
-      "sha256": "000d0785269ae3e4b3e156a6b14df3735b3eef5e4093e00e258fe562ff69211e"
+      "sha256": "a744ef4fa5b59a623b30d1b023fb79ffb204017d9eab2abcb60c1df3baeb43bc"
     },
     {
-      "path": "versions/1.3.1/Prime-for-Mac.zip.part02",
-      "size": 18847212,
-      "sha256": "e38b8cb34a77b4ee2146b6b22f777f877977450ed20614bda1989084255abd1e"
+      "path": "versions/1.4.0/Prime-for-Mac.zip.part02",
+      "size": 18852449,
+      "sha256": "6e54a2479cb5ba15d2c2c412ae512fa05f2382f17dee88a6cf2cbc8c5b29c19c"
     }
   ]
 }
