@@ -1,24 +1,24 @@
 {
-  "version": "1.4.0",
-  "released": "2026-12-12T13:05:58.270Z",
-  "notes": "Web panels: sites like WhatsApp or Spotify in a bar at the left edge. Uses up to a third less memory with several tabs from the same site.",
-  "size": 123710049,
-  "sha256": "0905b5bcce3d06ae266504f963bccf200c02d7a815272d0eed7edeeb83fa4ea6",
+  "version": "1.4.1",
+  "released": "2026-12-12T13:21:55.290Z",
+  "notes": "Sidebar appears reliably again with the panel bar, panels work with more sites (notifications, sign-ins), and Settings text fixes.",
+  "size": 123711040,
+  "sha256": "ac8c4a3dee890cfadda004831fd60d2551235fc4431dcc8a58a791e043fa8d4c",
   "parts": [
     {
-      "path": "versions/1.4.0/Prime-for-Mac.zip.part00",
+      "path": "versions/1.4.1/Prime-for-Mac.zip.part00",
       "size": 52428800,
-      "sha256": "1cbe7c804f392a5ec5179d93c62969602bca7dc05c9352f63dc2e3c70bd568b9"
+      "sha256": "c9de0b1d14f915bc70ec5e7697e662578a443a447d6105e014d344d3666450cc"
     },
     {
-      "path": "versions/1.4.0/Prime-for-Mac.zip.part01",
+      "path": "versions/1.4.1/Prime-for-Mac.zip.part01",
       "size": 52428800,
-      "sha256": "a744ef4fa5b59a623b30d1b023fb79ffb204017d9eab2abcb60c1df3baeb43bc"
+      "sha256": "2ec919215b96cb6f99d21df277a749289d631f17ed1b359e3db50dcdebb0c80d"
     },
     {
-      "path": "versions/1.4.0/Prime-for-Mac.zip.part02",
-      "size": 18852449,
-      "sha256": "6e54a2479cb5ba15d2c2c412ae512fa05f2382f17dee88a6cf2cbc8c5b29c19c"
+      "path": "versions/1.4.1/Prime-for-Mac.zip.part02",
+      "size": 18853440,
+      "sha256": "30cef26074c39cc5f37936b1abb08d1928a8af78e2749fb92e6065700b9d2a8b"
     }
   ]
 }
