@@ -1,24 +1,24 @@
 {
-  "version": "1.4.2",
-  "released": "2026-12-12T13:57:06.176Z",
-  "notes": "Each space now has its own web panels. New Web panels settings (Settings → Tabs & Window): put the icons in their own bar or inside the tab sidebar, left or right side, icons at the top, middle or bottom, small/medium/large icons, new panels floating or pinned, and full-height panels.",
-  "size": 123713138,
-  "sha256": "cb987811fca0dd935014cbdb8935fa332a0a936624183943f713d8de21b7c817",
+  "version": "1.4.3",
+  "released": "2026-12-12T14:28:56.457Z",
+  "notes": "Auto-hide panel bar: in Settings → Tabs & Window → Web panels (or ⌥⌘P), the panel bar hides and slides in when the pointer touches its window edge, so the page gets the full width.",
+  "size": 123713883,
+  "sha256": "4592ae906634759c903d3f975c2850c9d2def78125f1b26ecd713e200ee016cc",
   "parts": [
     {
-      "path": "versions/1.4.2/Prime-for-Mac.zip.part00",
+      "path": "versions/1.4.3/Prime-for-Mac.zip.part00",
       "size": 52428800,
-      "sha256": "048b8689841410c379a44cdd35032eb25db03e47010ecca3fc0e88b7e60521e5"
+      "sha256": "3a1e6fee00adc093c6a69207b1a5bde0d4627b7d8b5b3df6bd2675f052819a29"
     },
     {
-      "path": "versions/1.4.2/Prime-for-Mac.zip.part01",
+      "path": "versions/1.4.3/Prime-for-Mac.zip.part01",
       "size": 52428800,
-      "sha256": "cbac3607a1b7b414a158605064317b569e53e3b3ba1c9b08d7265bc2a027f0e0"
+      "sha256": "6f2fee45355f28ae612def64e59d65ac036c365d84d38a1b9c8686253d809e89"
     },
     {
-      "path": "versions/1.4.2/Prime-for-Mac.zip.part02",
-      "size": 18855538,
-      "sha256": "b61f0bde1cd1bdeb9cb48194fad764e22708dd2c09bcc1fcf76ce98c086e2ee8"
+      "path": "versions/1.4.3/Prime-for-Mac.zip.part02",
+      "size": 18856283,
+      "sha256": "78678d6425871d1966c860c301fac426dcb8b0370d2ee8182d3c3f5d43db7099"
     }
   ]
 }
