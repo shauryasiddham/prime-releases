@@ -1,24 +1,24 @@
 {
-  "version": "1.4.4",
-  "released": "2026-12-12T14:35:17.071Z",
-  "notes": "Includes 1.4.3's auto-hide panel bar (Settings → Tabs & Window → Web panels, or ⌥⌘P). Fixes updates: Prime now finds a newer update even after it has already downloaded an older one.",
-  "size": 123714016,
-  "sha256": "52e65c4dec2724b9f095c077862ceb62912b36985f4ab22820b2ea3766ce2d1a",
+  "version": "1.4.5",
+  "released": "2026-12-12T14:57:01.993Z",
+  "notes": "The auto-hiding panel bar now appears anywhere along its side of the window, in every window style, not just at the top corner.",
+  "size": 123714100,
+  "sha256": "4b846affe8aeb2b2106ad602920edc8b22e8035f66b015a2bd3726c57a7b543a",
   "parts": [
     {
-      "path": "versions/1.4.4/Prime-for-Mac.zip.part00",
+      "path": "versions/1.4.5/Prime-for-Mac.zip.part00",
       "size": 52428800,
-      "sha256": "99d221b728ccfde8d78d7e145c9e40bd5ca5d5cb8311af4821946221f600ac13"
+      "sha256": "4231416d03e597392cb852281d5c18a75448d805583eb80691d95ad5fa6241bd"
     },
     {
-      "path": "versions/1.4.4/Prime-for-Mac.zip.part01",
+      "path": "versions/1.4.5/Prime-for-Mac.zip.part01",
       "size": 52428800,
-      "sha256": "f1e1330347b4749a62bd62003033de05478528f38c1cb1567f13b08d19fb5960"
+      "sha256": "72e5efb90b727388f0c1ecb631a89dbb5b3b17c3cf1d88b9ae385aa153fe03cc"
     },
     {
-      "path": "versions/1.4.4/Prime-for-Mac.zip.part02",
-      "size": 18856416,
-      "sha256": "c974f30320848d50e9b6931f85b0eb1981eb839ca6f9dafc219ccfba232f5544"
+      "path": "versions/1.4.5/Prime-for-Mac.zip.part02",
+      "size": 18856500,
+      "sha256": "68ec8071e16b7da66b18d67efe7a354308732b2de5dca850ffccbd599a473269"
     }
   ]
 }
