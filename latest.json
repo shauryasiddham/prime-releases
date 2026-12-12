@@ -1,24 +1,24 @@
 {
-  "version": "1.4.5",
-  "released": "2026-12-12T14:57:01.993Z",
-  "notes": "The auto-hiding panel bar now appears anywhere along its side of the window, in every window style, not just at the top corner.",
-  "size": 123714100,
-  "sha256": "4b846affe8aeb2b2106ad602920edc8b22e8035f66b015a2bd3726c57a7b543a",
+  "version": "1.4.6",
+  "released": "2026-12-12T15:23:35.113Z",
+  "notes": "Google (and other) sign-ins inside embedded boxes like Gleam giveaways now work: the box stays signed in after the sign-in pop-up, while other third-party cookies stay blocked.",
+  "size": 123715028,
+  "sha256": "c2ef6d85b77993b920b9be90b9402474b6f4329cb1182533bc255cd326206bed",
   "parts": [
     {
-      "path": "versions/1.4.5/Prime-for-Mac.zip.part00",
+      "path": "versions/1.4.6/Prime-for-Mac.zip.part00",
       "size": 52428800,
-      "sha256": "4231416d03e597392cb852281d5c18a75448d805583eb80691d95ad5fa6241bd"
+      "sha256": "a1ab6728474445a7bf1db9b4dd6abe1ef199464032a0031c45c0900555c4b9b7"
     },
     {
-      "path": "versions/1.4.5/Prime-for-Mac.zip.part01",
+      "path": "versions/1.4.6/Prime-for-Mac.zip.part01",
       "size": 52428800,
-      "sha256": "72e5efb90b727388f0c1ecb631a89dbb5b3b17c3cf1d88b9ae385aa153fe03cc"
+      "sha256": "dd101267bf84fb02ec6b62d286664053abd3c1dc51b84d8e15b3e5f58aef7d92"
     },
     {
-      "path": "versions/1.4.5/Prime-for-Mac.zip.part02",
-      "size": 18856500,
-      "sha256": "68ec8071e16b7da66b18d67efe7a354308732b2de5dca850ffccbd599a473269"
+      "path": "versions/1.4.6/Prime-for-Mac.zip.part02",
+      "size": 18857428,
+      "sha256": "cd77b3254166df72ebdcd1f2ef2ff22a2132f05bcecf3c400eb4ceee50e8c3a7"
     }
   ]
 }
