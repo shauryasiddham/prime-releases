@@ -1,24 +1,24 @@
 {
-  "version": "1.4.7",
-  "released": "2026-12-15T10:58:33.194Z",
-  "notes": "Claude: faster pages in tabs Claude is using (videos and tracking pings skipped; switch in Settings → Assistant), quicker start when you press ⌘E, a fix for one of Claude's background pages, and a Speed section in Claude's Copy report showing where the time goes.",
-  "size": 123716885,
-  "sha256": "f2587fce0e03f79dfd3e41112c55b7c17d159701447b1a6d98796a83a645b6e7",
+  "version": "1.5.0",
+  "released": "2026-12-17T13:50:53.647Z",
+  "notes": "Search suggestions as you type in the new tab and address bar, with instant answers for maths and unit conversions. Favourite sites on the new tab page. Translate pages in place. Smoother: ad-block lists now update in the background without freezing the browser.",
+  "size": 123733201,
+  "sha256": "945c8618ee55bca7a89bfaf6572d7dbd6b38062941531654ade3e95a40aaf187",
   "parts": [
     {
-      "path": "versions/1.4.7/Prime-for-Mac.zip.part00",
+      "path": "versions/1.5.0/Prime-for-Mac.zip.part00",
       "size": 52428800,
-      "sha256": "aff6851a80d8fe84c010a99442e79542032d1283189f289712292058934d3d11"
+      "sha256": "96bd42700fde9e88b8e3bbb7abedef8caca5361a29a2b036ff28076a7176538a"
     },
     {
-      "path": "versions/1.4.7/Prime-for-Mac.zip.part01",
+      "path": "versions/1.5.0/Prime-for-Mac.zip.part01",
       "size": 52428800,
-      "sha256": "f32ada84e927770f2006c8ebf282bcb963325531748a56babd1258351aa0a50f"
+      "sha256": "d910130456a410e182ec6aaab4635fdc4c83c22804aebdb866ffdd0421a36f91"
     },
     {
-      "path": "versions/1.4.7/Prime-for-Mac.zip.part02",
-      "size": 18859285,
-      "sha256": "1a6f261f653eb8682f99dfe4b3e8cae47c3d79d10c249bb0857c906e442f4263"
+      "path": "versions/1.5.0/Prime-for-Mac.zip.part02",
+      "size": 18875601,
+      "sha256": "b9301d29ef80053100ef11476bfcca1e33235ab0bc35753a7198c0ecbddd3519"
     }
   ]
 }
