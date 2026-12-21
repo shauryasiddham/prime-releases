@@ -1,24 +1,24 @@
 {
-  "version": "1.5.0",
-  "released": "2026-12-17T13:50:53.647Z",
-  "notes": "Search suggestions as you type in the new tab and address bar, with instant answers for maths and unit conversions. Favourite sites on the new tab page. Translate pages in place. Smoother: ad-block lists now update in the background without freezing the browser.",
-  "size": 123733201,
-  "sha256": "945c8618ee55bca7a89bfaf6572d7dbd6b38062941531654ade3e95a40aaf187",
+  "version": "1.5.1",
+  "released": "2026-12-21T11:16:28.500Z",
+  "notes": "Side panels and the auto-hiding panel bar no longer block the page: clicks and scrolling go straight through to the tab (and close the panel), and the bar and panel put themselves away quickly when your pointer leaves them or the window.",
+  "size": 124075336,
+  "sha256": "f4415a1de155f14ae877daf48b2d16cc57415a6655daa742f0fa05adf19a12af",
   "parts": [
     {
-      "path": "versions/1.5.0/Prime-for-Mac.zip.part00",
+      "path": "versions/1.5.1/Prime-for-Mac.zip.part00",
       "size": 52428800,
-      "sha256": "96bd42700fde9e88b8e3bbb7abedef8caca5361a29a2b036ff28076a7176538a"
+      "sha256": "3a80dc0f8dc3baeb763eb62c8ed964a9ad35e33d5f35d4226134e4c51f803de1"
     },
     {
-      "path": "versions/1.5.0/Prime-for-Mac.zip.part01",
+      "path": "versions/1.5.1/Prime-for-Mac.zip.part01",
       "size": 52428800,
-      "sha256": "d910130456a410e182ec6aaab4635fdc4c83c22804aebdb866ffdd0421a36f91"
+      "sha256": "1bfbde2940777ddc050eb100e746224e9a5d74fc50d19d9d0c2842fc0a3d6c2c"
     },
     {
-      "path": "versions/1.5.0/Prime-for-Mac.zip.part02",
-      "size": 18875601,
-      "sha256": "b9301d29ef80053100ef11476bfcca1e33235ab0bc35753a7198c0ecbddd3519"
+      "path": "versions/1.5.1/Prime-for-Mac.zip.part02",
+      "size": 19217736,
+      "sha256": "84ff36d0f56c7bdefbb4b45103688f8fe0d36c2898abe8e2b37ada6077642498"
     }
   ]
 }
