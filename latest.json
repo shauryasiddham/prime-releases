@@ -1,24 +1,24 @@
 {
-  "version": "1.5.1",
-  "released": "2026-12-21T11:16:28.500Z",
-  "notes": "Side panels and the auto-hiding panel bar no longer block the page: clicks and scrolling go straight through to the tab (and close the panel), and the bar and panel put themselves away quickly when your pointer leaves them or the window.",
-  "size": 124075336,
-  "sha256": "f4415a1de155f14ae877daf48b2d16cc57415a6655daa742f0fa05adf19a12af",
+  "version": "1.5.2",
+  "released": "2026-12-22T02:25:41.403Z",
+  "notes": "Tabs only open in split view when you deliberately hold one over a page edge; Performance page shows where page-load time goes; faster name lookups and warm-up of favourite sites",
+  "size": 124077964,
+  "sha256": "0ced6c8b9d18d9fd98d650845ec435fd5599cec1e00d96e0607a7d1b2533c0fe",
   "parts": [
     {
-      "path": "versions/1.5.1/Prime-for-Mac.zip.part00",
+      "path": "versions/1.5.2/Prime-for-Mac.zip.part00",
       "size": 52428800,
-      "sha256": "3a80dc0f8dc3baeb763eb62c8ed964a9ad35e33d5f35d4226134e4c51f803de1"
+      "sha256": "e2dc09ac3474e34ca933dbbc6d5b2884588fc9d7e8dad8c303ae6d054e320ad7"
     },
     {
-      "path": "versions/1.5.1/Prime-for-Mac.zip.part01",
+      "path": "versions/1.5.2/Prime-for-Mac.zip.part01",
       "size": 52428800,
-      "sha256": "1bfbde2940777ddc050eb100e746224e9a5d74fc50d19d9d0c2842fc0a3d6c2c"
+      "sha256": "9debd6fac4f9be962ebf51b4365e986c242ce6ada18a59a034c213c81e297b5c"
     },
     {
-      "path": "versions/1.5.1/Prime-for-Mac.zip.part02",
-      "size": 19217736,
-      "sha256": "84ff36d0f56c7bdefbb4b45103688f8fe0d36c2898abe8e2b37ada6077642498"
+      "path": "versions/1.5.2/Prime-for-Mac.zip.part02",
+      "size": 19220364,
+      "sha256": "48adb1cbdd8d61f8447c9e5656fe53d968e99104d67ba941f9206a887549adbd"
     }
   ]
 }
